@@ -1,0 +1,9 @@
+name = "single-pool-lean"
+defaultTargets = ["SinglePool", "difftest"]
+
+[[lean_lib]]
+name = "SinglePool"
+
+[[lean_exe]]
+name = "difftest"
+root = "DiffTest"
